@@ -25,7 +25,6 @@ J'ai fait des recherches par rapport à la création d'une forme dans la fenêtr
 ### 08.02
 Après discussion avec Jerome, nous pensons que OpenTK semble un peu compliqué, donc j'ai fait des recherches pour un possible change
 
-(SEPASEPASEPASEPASEPASESEPASEPASEPASEPASEPASESEPASEPASEPASEPASEPASESEPASEPASEPASEPASEPASESEPASEPASEPASEPASEPASESEPASEPASEPASEPASEPASE)
 
 ## Jérôme
 ***
