@@ -10,3 +10,4 @@ points négatifs
 - methodologie (outils à disposition, respect des consignes, tâches stéréotypess)
 - Respect des consignes
 - Utilisation appropriée des outils à disposition (sur github, faire une branche sprint X, etc...)
+- Tout le monde ne participe pas à la même échelle
