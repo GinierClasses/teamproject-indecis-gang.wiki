@@ -15,7 +15,17 @@ Ce jour là nous avons fait un appel avec Hiago et Jérôme afin de faire un poi
 ### 25.01
 Avec toute l'équipe nous avons discuté et développer l'idée globale du jeu
 
-(à compléter)
+### 01.02
+Avec Jérôme on à explorés les documentations par rapport à OpenTK/OpenGL
+Nous avons pu créer une fenêtre de base 
+
+### 07.02
+J'ai fait des recherches par rapport à la création d'une forme dans la fenêtre de jeu
+
+### 08.02
+Après discussion avec Jerome, nous pensons que OpenTK semble un peu compliqué, donc j'ai fait des recherches pour un possible change
+
+(SEPASEPASEPASEPASEPASESEPASEPASEPASEPASEPASESEPASEPASEPASEPASEPASESEPASEPASEPASEPASEPASESEPASEPASEPASEPASEPASESEPASEPASEPASEPASEPASE)
 
 ## Jérôme
 ***
