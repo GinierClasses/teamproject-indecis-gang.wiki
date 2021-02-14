@@ -1,8 +1,8 @@
-Notre projet est un jeu solo dans lequel on doit protéger notre base à l'aide de troupes que l'on pose sur un quadrillage, afin de se protéger des vagues d'ennemis
+## **Notre projet est un jeu solo dans lequel on doit protéger notre base à l'aide de troupes que l'on pose sur un quadrillage, afin de se protéger des vagues d'ennemis**
 
 - les troupes sont immobiles, elles ne peuvent que agir en tirant, ou en dégâts de zones
 
-Les troupes que l'on pose coutent chacune une certaine somme :
+## Les troupes que l'on pose ont différents types:
 
 - les tireur de base, tire devant eux
 - les tireur moyen, tire devant eux
@@ -16,12 +16,12 @@ Les troupes que l'on pose coutent chacune une certaine somme :
 - les bombes directionnelle, explose tout la lignée
 - (les bombes de glace, ralenti les ennemis sur les 8 blocs autour)
 
-Les ennemis interviennent par vague
+## Les ennemis interviennent par vague
 - le nombre de vague change selon le niveau
 - la durée d'une vague change selon le niveau
 - les ennemi change selon le niveau
 
-un ennemi peut être plus ou moins :
+## un ennemi peut être plus ou moins :
 - fort
 - rapide
 - résistant
