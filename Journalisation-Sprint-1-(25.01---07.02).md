@@ -40,5 +40,6 @@ Avec toute l'équipe nous avons discuté et développer l'idée globale du jeu
 ### 25.01
 Avec toute l'équipe nous avons discuté et développer l'idée globale du jeu
 
-(à compléter)
+Pendant ce jour là j'ai principalement continué à développer les idées du jeu
+
 
