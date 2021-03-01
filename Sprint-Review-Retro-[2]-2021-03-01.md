@@ -1,4 +1,4 @@
-# Sprint [1] - 2021-02-08
+# Sprint [2] - 2021-03-01
 
 ## SPRINT REVIEW
 ***
@@ -13,3 +13,5 @@ Nous avons donc abandonné l'idée d'utiliser OpenTK, au profit d'un framework n
 ***
 
 ![Tableau sprint retro](https://i.imgur.com/dNXQM8u.png)
+
+**Kilian Aiello**
