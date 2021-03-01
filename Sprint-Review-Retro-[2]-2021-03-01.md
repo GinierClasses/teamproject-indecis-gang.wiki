@@ -1,1 +1,10 @@
+# Sprint [1] - 2021-02-08
+
+## SPRINT REVIEW
+***
+
+Lors de ce Sprint 2, qui à durée 3 semaines cette fois ci, il y a eu pas mal de changement qui sont affichés dans le tableau ci dessous
+
 ![Tableau sprint reviews](https://i.imgur.com/shi2d7O.png)
+
+Nous avons donc abandonné l'idée d'utiliser OpenTK, au profit d'un framework nommé "MonoGame"
