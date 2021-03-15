@@ -20,6 +20,7 @@ Avoir une maquette fonctionnelle, Un début d'interface et d'éléments graphiqu
 ## SPRINT RETRO
 ***
 
+![](https://i.imgur.com/x565ryq.png)
 
 
 **Kilian Aiello**
