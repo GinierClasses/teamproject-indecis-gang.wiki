@@ -8,6 +8,6 @@ Valeurs par défaut :
 À définir
 
 Méthodes :
-> GenerateMoney : Méthode s'occupant de l'incrémentation de la variable "Money", elle contient une boucle qui va vérifier qu'il y a une partie en cours à chaque itération
->> - Si "true" : La variable "Money" est incrémenter et la boucle recommence
->> - Si "false" : La variable "Money" n'est pas incrémenter et la boucle de recommence pas
+- GenerateMoney : Méthode s'occupant de l'incrémentation de la variable "Money", elle contient une boucle qui va vérifier qu'il y a une partie en cours à chaque itération
+-- Si "true" : La variable "Money" est incrémenter et la boucle recommence
+-- Si "false" : La variable "Money" n'est pas incrémenter et la boucle de recommence pas
