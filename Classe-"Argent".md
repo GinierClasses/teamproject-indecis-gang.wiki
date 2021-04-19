@@ -1,5 +1,5 @@
 Variables :
-1. "Money" : Variable qui va indiquer au joueur l'argent qu'il possède
+1. `Money` : Variable qui va indiquer au joueur l'argent qu'il possède
 2. "AddedMoney" : Variable qui va incrémenter la variable "Money" passé un certain délais
 3. "MaxMoney" : Variable qui va définir l'argent que le joueur peut avoir au maximum
 4. "GenerationTime" : Délai d'incrémentation de la variable "Money"
