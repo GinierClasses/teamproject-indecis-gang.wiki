@@ -10,6 +10,10 @@ Le groupe est composé de 4 personnes :
 L'objectif de ce projet va être de faire interagir un bot Telegram a une API pour récolter des infos.
 L'API va se remplir de manière autonome et va se baser sur les news d'un site TECH.
 
+## Liens utiles
+
+...
+
 
 
 
