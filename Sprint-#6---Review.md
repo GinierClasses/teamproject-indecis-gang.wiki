@@ -18,7 +18,9 @@
 * Mise en forme plus jolie pour l'affichage des news
 > ### 💡 Nice to Have
 > Une genre d'interface contrôlable a l'aide d'emote sous les messages (faisant office de boutons pour les requêtes)
+>
 > Recherche des articles par nom d'auteurs/catégorie
+>
 > Affichage settings avec /settings
 
 
