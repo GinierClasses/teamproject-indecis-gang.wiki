@@ -10,6 +10,7 @@
 ## ❗Les fonctions qu'on veut voir dans le prochain sprint:
 * ...
 ### 🟢Liste des issues créés
+* ...
 
 
 
