@@ -16,7 +16,6 @@
 * Liste de toutes les commandes qu'on pourra faire sur Telegram 
 * Mise en forme plus jolie pour l'affichage des news
 
-* 
 ### 🟢Liste des issues créés
 * ...
 
