@@ -5,6 +5,7 @@
 * Création d'un modèle de donnée pour la DB
 * Le `/notification` est crée, mais pas encore de liaison à la DB
 * Récupération du flux RSS de `https://www.tomshardware.fr/` et conversion du flux en string (format json)
+* Debut gestion base de donnée (En attente du push de Hiago...)
 
 ## ➡Les issues qu'on va reporter au prochain sprint :
 * [#78 - lastNews](https://github.com/GinierClasses/teamproject-indecis-gang/projects/9#card-60588986)
