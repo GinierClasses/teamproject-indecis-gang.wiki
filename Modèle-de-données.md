@@ -7,4 +7,4 @@ Cette même table est relié à deux autres:
 
 Une table `T_User` est présente pour stocker l'ID Telegram de chaque utilisateur, ainsi que les paramètres qu'il pourra changer à l'aide de commande
 
-![MCD_MLD_MPD](https://i.imgur.com/Uqp5OeG.png)
+![MCD_MLD_MPD](https://i.imgur.com/GTLBBYb.png)
