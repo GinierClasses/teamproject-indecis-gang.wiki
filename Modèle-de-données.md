@@ -1,0 +1,1 @@
+Pour les biens du projet, on va avoir besoin d'une base de données afin de stocker les données récoltées 
