@@ -13,7 +13,8 @@
 * (Jérôme) Faire un modèle de donnée sans l'Entity Framework (la fameuse issue #77)
 * (Kilian et Ruben) Avancer dans nos issues sans la liaison BDD
 
-## ➡Les issues qu'on va reporter au prochain sprint :
+## ➡Les issues qu'on va reporter au prochain sprint / Les modifications :
+* [#93](https://github.com/GinierClasses/teamproject-indecis-gang/projects/9#card-60814040)¨
 * 
 
 ## ❗Ce qu'on veut voir dans le prochain sprint:
