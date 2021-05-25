@@ -25,6 +25,13 @@
 * les docs/wiki mise à jour
 
 ## 🟢Liste des issues créés
-* ...
+* [#107](https://github.com/GinierClasses/teamproject-indecis-gang/projects/9#card-61821749)
+* [#108](https://github.com/GinierClasses/teamproject-indecis-gang/projects/9#card-61821916)
+* [#106](https://github.com/GinierClasses/teamproject-indecis-gang/projects/9#card-61821010)
+* [#109](https://github.com/GinierClasses/teamproject-indecis-gang/projects/9#card-61822151)
+* [#110](https://github.com/GinierClasses/teamproject-indecis-gang/projects/9#card-61822697)
+
+
+
 
 
