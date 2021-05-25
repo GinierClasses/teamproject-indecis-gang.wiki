@@ -10,6 +10,10 @@
 ## ➡Les issues qu'on va reporter au prochain sprint :
 * [#78 - lastNews](https://github.com/GinierClasses/teamproject-indecis-gang/projects/9#card-60588986)
 * [#77 - SGBD](https://github.com/GinierClasses/teamproject-indecis-gang/projects/9#card-60587706)
+* [#88 - /notification](https://github.com/GinierClasses/teamproject-indecis-gang/projects/9#card-60812223)
+* [#90 - Fonctions settings](https://github.com/GinierClasses/teamproject-indecis-gang/projects/9#card-60812790)
+* [#87 - 2 commandes settings](https://github.com/GinierClasses/teamproject-indecis-gang/projects/9#card-60811367)
+* [#93 - wiki techno](https://github.com/GinierClasses/teamproject-indecis-gang/projects/9#card-60814040)
 
 ## ❗Ce qu'on veut voir dans le prochain sprint:
 * Base de donnée fonctionnelle (en attente de Hiago)
