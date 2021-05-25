@@ -4,7 +4,7 @@
 ## ✅Ce qui à été fait par rapport au dernier sprint :
 * Liaison avec la base de donnée locale
 * Modèle des entités de la base de donnée
-* Création du "Data Access Laylout" (liaison C# -> BDD)
+* Création du "Data Access Layout" (liaison C# -> BDD)
 
 
 ## 🤯Les difficultés du sprint:
