@@ -16,17 +16,13 @@
 * [#93 - wiki techno](https://github.com/GinierClasses/teamproject-indecis-gang/projects/9#card-60814040)
 
 ## ❗Ce qu'on veut voir dans le prochain sprint:
-* Base de donnée fonctionnelle (en attente de Hiago)
-* Rajout de la table utilisateur et de ses paramètres
-* Liste de toutes les commandes qu'on pourra faire sur Telegram 
-* Mise en forme plus jolie pour l'affichage des news
-> ### 💡 Nice to Have
-> Une genre d'interface contrôlable a l'aide d'emote sous les messages (faisant office de boutons pour les requêtes)
->
-> Recherche des articles par nom d'auteurs/catégorie
->
-> Affichage settings avec /settings
-
+* !! Projet fonctionnel 
+* Ajout des données dans la base
+* la commande /settings qui communique avec l'API
+* /getNews qui communique avec l'API
+* Notifications automatiques fonctionnelles
+* Création d'un petit programme "timer" pour la mise à jour de l'API
+* les docs/wiki mise à jour
 
 ## 🟢Liste des issues créés
 * ...
