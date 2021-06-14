@@ -12,7 +12,8 @@ L'API va se remplir de manière autonome et va se baser sur les news d'un site T
 
 ## Liens utiles
 
-...
+[Modèle de données](https://github.com/GinierClasses/teamproject-indecis-gang/wiki/Mod%C3%A8le-de-donn%C3%A9es)
+
 
 
 
