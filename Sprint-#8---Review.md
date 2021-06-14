@@ -1,6 +1,6 @@
 # Sprint #8 - Review
 
-Le projet touche à sa fin, sans être vraiment très fonctionnel
+Le projet touche à sa fin, sans être vraiment très fonctionnel.
 Cela est la cause de pleins de choses, dont une grosse démotivation de l'ensemble de l'équipe (en plus du pc Kilian qui ne veut toujours pas lancer le programme)
 
 ## [Liste d'issues terminées ( Dans la colonne Done)](https://github.com/GinierClasses/teamproject-indecis-gang/projects/9#column-14034555)
